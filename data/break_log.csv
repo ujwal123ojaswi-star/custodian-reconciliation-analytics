@@ -1,0 +1,88 @@
+break_id,position_id,break_type,opened_date,resolved_date,status,dollar_value
+BRK-00001,POS-0001,Quantity / Trade Timing,2026-07-31,,Open,703670.36
+BRK-00002,POS-0003,Price Difference,2026-07-23,,Open,8941.15
+BRK-00003,POS-0004,Quantity / Trade Timing,2026-07-30,,Open,1472093.32
+BRK-00004,POS-0005,Accrued Interest Difference,2026-07-20,,Open,9.55
+BRK-00005,POS-0006,Price Difference,2026-07-29,,Open,21223.25
+BRK-00006,POS-0013,Price Difference,2026-07-24,,Open,20543.19
+BRK-00007,POS-0028,Accrued Interest Difference,2026-07-20,,Open,4.38
+BRK-00008,POS-0029,Quantity / Trade Timing,2026-07-19,,Open,1724364.08
+BRK-00009,POS-0033,Price Difference,2026-07-26,,Open,7073.67
+BRK-00010,POS-0035,Price Difference,2026-07-27,,Open,3838.85
+BRK-00011,POS-0042,Price Difference,2026-07-27,,Open,9700.79
+BRK-00012,POS-0048,Accrued Interest Difference,2026-07-30,,Open,10.55
+BRK-00013,POS-0050,Accrued Interest Difference,2026-07-27,,Open,21.22
+BRK-00014,POS-0051,Price Difference,2026-07-24,,Open,187290.77
+BRK-00015,POS-0055,Accrued Interest Difference,2026-07-30,,Open,5.15
+BRK-00016,POS-0069,Accrued Interest Difference,2026-07-21,,Open,15.59
+BRK-00017,POS-0078,Quantity / Trade Timing,2026-07-25,,Open,1704963.57
+BRK-00018,POS-0081,Extra at Custodian,2026-07-26,,Open,1498898.86
+BRK-00019,POS-0082,Extra at Custodian,2026-07-30,,Open,1850766.67
+BRK-00020,POS-0020,Accrued Interest Difference,2026-06-17,2026-06-21,Resolved,5971.6
+BRK-00021,POS-0020,Quantity / Trade Timing,2026-07-13,2026-07-16,Resolved,33635.39
+BRK-00022,POS-0037,Accrued Interest Difference,2026-07-11,2026-07-13,Resolved,7322.5
+BRK-00023,POS-0012,Extra at Custodian,2026-07-18,2026-07-30,Resolved,9009.65
+BRK-00024,POS-0069,Price Difference,2026-06-26,2026-06-27,Resolved,44117.13
+BRK-00025,POS-0063,Missing at Custodian,2026-07-15,2026-07-28,Resolved,2830.71
+BRK-00026,POS-0065,Price Difference,2026-07-10,2026-07-11,Resolved,39832.9
+BRK-00027,POS-0016,Price Difference,2026-07-04,2026-07-08,Resolved,8121.5
+BRK-00028,POS-0002,Quantity / Trade Timing,2026-06-19,2026-06-23,Resolved,44109.21
+BRK-00029,POS-0073,Price Difference,2026-07-09,2026-07-12,Resolved,35370.01
+BRK-00030,POS-0024,Quantity / Trade Timing,2026-07-11,2026-07-15,Resolved,6872.81
+BRK-00031,POS-0053,Accrued Interest Difference,2026-06-25,2026-07-02,Resolved,13839.88
+BRK-00032,POS-0073,Accrued Interest Difference,2026-07-09,2026-07-14,Resolved,29355.8
+BRK-00033,POS-0003,Missing at Custodian,2026-07-03,2026-07-21,Resolved,7020.38
+BRK-00034,POS-0001,Accrued Interest Difference,2026-07-06,2026-07-12,Resolved,21547.93
+BRK-00035,POS-0001,Accrued Interest Difference,2026-06-21,2026-06-23,Resolved,6380.62
+BRK-00036,POS-0013,Extra at Custodian,2026-06-27,2026-07-01,Resolved,19484.48
+BRK-00037,POS-0005,Quantity / Trade Timing,2026-07-17,2026-07-20,Resolved,28704.46
+BRK-00038,POS-0066,Extra at Custodian,2026-07-02,2026-07-06,Resolved,10106.23
+BRK-00039,POS-0049,Accrued Interest Difference,2026-07-23,2026-07-28,Resolved,14540.02
+BRK-00040,POS-0079,Extra at Custodian,2026-06-17,2026-06-23,Resolved,21546.32
+BRK-00041,POS-0065,Accrued Interest Difference,2026-06-21,2026-06-24,Resolved,25931.62
+BRK-00042,POS-0078,Quantity / Trade Timing,2026-07-08,2026-07-11,Resolved,29298.5
+BRK-00043,POS-0020,Missing at Custodian,2026-07-09,2026-07-22,Resolved,14503.15
+BRK-00044,POS-0024,Quantity / Trade Timing,2026-07-17,2026-07-19,Resolved,19641.25
+BRK-00045,POS-0068,Accrued Interest Difference,2026-07-07,2026-07-12,Resolved,16485.32
+BRK-00046,POS-0020,Extra at Custodian,2026-07-06,2026-07-19,Resolved,39933.57
+BRK-00047,POS-0005,Missing at Custodian,2026-06-21,2026-07-08,Resolved,22862.03
+BRK-00048,POS-0054,Missing at Custodian,2026-07-06,2026-07-14,Resolved,14424.5
+BRK-00049,POS-0065,Missing at Custodian,2026-07-06,2026-07-22,Resolved,22438.72
+BRK-00050,POS-0078,Price Difference,2026-06-20,2026-06-21,Resolved,37952.9
+BRK-00051,POS-0075,Price Difference,2026-07-18,2026-07-19,Resolved,12915.27
+BRK-00052,POS-0010,Accrued Interest Difference,2026-06-29,2026-07-03,Resolved,14399.64
+BRK-00053,POS-0062,Price Difference,2026-06-18,2026-06-22,Resolved,1054.85
+BRK-00054,POS-0068,Accrued Interest Difference,2026-07-19,2026-07-25,Resolved,17002.87
+BRK-00055,POS-0056,Extra at Custodian,2026-07-14,2026-07-18,Resolved,27197.48
+BRK-00056,POS-0066,Missing at Custodian,2026-06-20,2026-07-01,Resolved,43145.94
+BRK-00057,POS-0068,Quantity / Trade Timing,2026-06-19,2026-06-23,Resolved,34835.88
+BRK-00058,POS-0005,Corporate Action Timing,2026-06-08,2026-06-10,Resolved,1873.12
+BRK-00059,POS-0011,Corporate Action Timing,2026-06-13,2026-06-17,Resolved,328.12
+BRK-00060,POS-0012,Corporate Action Timing,2026-07-16,,Open,1859.37
+BRK-00061,POS-0014,Corporate Action Timing,2026-03-30,2026-04-07,Resolved,1422.19
+BRK-00062,POS-0015,Corporate Action Timing,2026-04-16,2026-05-27,Resolved,1367.19
+BRK-00063,POS-0020,Corporate Action Timing,2026-03-14,2026-03-17,Resolved,653.44
+BRK-00064,POS-0024,Corporate Action Timing,2026-07-21,,Open,1686.25
+BRK-00065,POS-0029,Corporate Action Timing,2026-06-04,2026-06-06,Resolved,500.0
+BRK-00066,POS-0033,Corporate Action Timing,2026-04-28,2026-05-05,Resolved,2120.62
+BRK-00067,POS-0034,Corporate Action Timing,2026-05-25,2026-05-26,Resolved,2503.12
+BRK-00068,POS-0035,Corporate Action Timing,2026-06-06,2026-06-07,Resolved,2874.38
+BRK-00069,POS-0036,Corporate Action Timing,2026-07-12,2026-07-21,Resolved,1791.56
+BRK-00070,POS-0041,Corporate Action Timing,2026-06-19,2026-06-25,Resolved,1170.0
+BRK-00071,POS-0042,Corporate Action Timing,2026-07-29,,Open,1693.12
+BRK-00072,POS-0044,Corporate Action Timing,2026-03-16,2026-03-22,Resolved,1061.56
+BRK-00073,POS-0045,Corporate Action Timing,2026-04-15,2026-05-20,Resolved,320.31
+BRK-00074,POS-0052,Corporate Action Timing,2026-05-15,2026-06-01,Resolved,2975.0
+BRK-00075,POS-0053,Corporate Action Timing,2026-06-28,2026-06-29,Resolved,3322.81
+BRK-00076,POS-0058,Corporate Action Timing,2026-05-24,2026-06-13,Resolved,2851.88
+BRK-00077,POS-0064,Corporate Action Timing,2026-05-11,2026-05-19,Resolved,4738.75
+BRK-00078,POS-0065,Corporate Action Timing,2026-06-21,2026-07-31,Resolved,792.81
+BRK-00079,POS-0066,Corporate Action Timing,2026-07-30,,Open,2831.25
+BRK-00080,POS-0068,Corporate Action Timing,2026-03-26,2026-04-02,Resolved,3900.0
+BRK-00081,POS-0069,Corporate Action Timing,2026-04-20,2026-05-25,Resolved,3890.31
+BRK-00082,POS-0070,Corporate Action Timing,2026-05-14,2026-06-27,Resolved,2066.25
+BRK-00083,POS-0071,Corporate Action Timing,2026-06-16,2026-06-23,Resolved,1242.19
+BRK-00084,POS-0074,Corporate Action Timing,2026-03-28,2026-04-08,Resolved,1032.5
+BRK-00085,POS-0076,Corporate Action Timing,2026-05-05,2026-05-06,Resolved,1640.62
+BRK-00086,POS-0077,Corporate Action Timing,2026-06-12,2026-06-29,Resolved,1596.56
+BRK-00087,POS-0080,Corporate Action Timing,2026-03-26,2026-04-07,Resolved,329.38

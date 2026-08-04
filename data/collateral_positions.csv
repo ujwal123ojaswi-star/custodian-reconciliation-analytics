@@ -1,0 +1,19 @@
+collateral_id,counterparty,instrument_type,notional,margin_rate_pct,required_collateral,collateral_type,posted_collateral,surplus_deficit,surplus_deficit_pct,flag,valuation_date
+COL-001,Meridian Prime Brokerage,Repo,30500000,1.908,581908.19,Cash (USD),573894.39,-8013.8,-1.38,In Tolerance,2026-07-31
+COL-002,Harborview Bank NA,IRS Margin,31500000,5.981,1884159.75,US Treasury,2037053.81,152894.06,8.11,Over-Collateralized,2026-07-31
+COL-003,Northgate Securities,TRS Margin,39200000,7.788,3052810.7,Agency MBS,2937922.03,-114888.67,-3.76,Under-Collateralized,2026-07-31
+COL-004,Cascade Global Markets,Repo,23100000,2.181,503865.49,Cash (USD),564573.29,60707.8,12.05,Over-Collateralized,2026-07-31
+COL-005,Sterling Clearing Corp,IRS Margin,3400000,5.771,196209.38,US Treasury,193909.51,-2299.87,-1.17,In Tolerance,2026-07-31
+COL-006,Oakmont Prime Services,TRS Margin,27700000,8.512,2357774.05,Agency MBS,2103391.24,-254382.81,-10.79,Under-Collateralized,2026-07-31
+COL-007,Meridian Prime Brokerage,Repo,30100000,2.181,656337.41,Cash (USD),651110.37,-5227.04,-0.8,In Tolerance,2026-07-31
+COL-008,Harborview Bank NA,IRS Margin,25600000,6.645,1701024.14,US Treasury,1701770.69,746.55,0.04,In Tolerance,2026-07-31
+COL-009,Northgate Securities,TRS Margin,27700000,6.871,1903282.93,Agency MBS,1925873.08,22590.15,1.19,In Tolerance,2026-07-31
+COL-010,Cascade Global Markets,Repo,27500000,1.843,506713.63,Cash (USD),475640.52,-31073.11,-6.13,Under-Collateralized,2026-07-31
+COL-011,Sterling Clearing Corp,IRS Margin,34400000,5.638,1939505.91,US Treasury,1933509.35,-5996.56,-0.31,In Tolerance,2026-07-31
+COL-012,Oakmont Prime Services,TRS Margin,12400000,8.928,1107039.53,Agency MBS,1093250.63,-13788.9,-1.25,In Tolerance,2026-07-31
+COL-013,Meridian Prime Brokerage,Repo,15000000,2.131,319587.52,Cash (USD),281273.16,-38314.36,-11.99,Under-Collateralized,2026-07-31
+COL-014,Harborview Bank NA,IRS Margin,13300000,5.834,775961.3,US Treasury,777704.23,1742.93,0.22,In Tolerance,2026-07-31
+COL-015,Northgate Securities,TRS Margin,39900000,8.482,3384363.66,Agency MBS,3373435.8,-10927.86,-0.32,In Tolerance,2026-07-31
+COL-016,Cascade Global Markets,Repo,36800000,1.998,735319.18,Cash (USD),732349.49,-2969.69,-0.4,In Tolerance,2026-07-31
+COL-017,Sterling Clearing Corp,IRS Margin,4600000,5.464,251323.86,US Treasury,250971.6,-352.26,-0.14,In Tolerance,2026-07-31
+COL-018,Oakmont Prime Services,TRS Margin,26100000,7.624,1989838.4,Agency MBS,2017250.97,27412.57,1.38,In Tolerance,2026-07-31
