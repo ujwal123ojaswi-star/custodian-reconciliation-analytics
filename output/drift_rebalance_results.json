@@ -1,0 +1,188 @@
+{
+  "driftThresholdPp": 3.0,
+  "sectorTargets": {
+    "US Treasury": 30.0,
+    "Agency": 10.0,
+    "Corporate IG": 35.0,
+    "Corporate HY": 10.0,
+    "Municipal": 15.0
+  },
+  "durationTargets": {
+    "0-3y": 20.0,
+    "3-7y": 35.0,
+    "7-15y": 30.0,
+    "15y+": 15.0
+  },
+  "sectorDrift": [
+    {
+      "sector": "Municipal",
+      "actualPct": 4.68,
+      "targetPct": 15.0,
+      "driftPp": -10.32,
+      "actualUsd": 25389121.2,
+      "targetUsd": 81375388.46,
+      "driftUsd": -55986267.26,
+      "flagged": true
+    },
+    {
+      "sector": "Corporate HY",
+      "actualPct": 17.3,
+      "targetPct": 10.0,
+      "driftPp": 7.3,
+      "actualUsd": 93852948.02,
+      "targetUsd": 54250258.97,
+      "driftUsd": 39602689.05,
+      "flagged": true
+    },
+    {
+      "sector": "Corporate IG",
+      "actualPct": 40.81,
+      "targetPct": 35.0,
+      "driftPp": 5.81,
+      "actualUsd": 221395306.86,
+      "targetUsd": 189875906.4,
+      "driftUsd": 31519400.46,
+      "flagged": true
+    },
+    {
+      "sector": "US Treasury",
+      "actualPct": 24.75,
+      "targetPct": 30.0,
+      "driftPp": -5.25,
+      "actualUsd": 134269390.96,
+      "targetUsd": 162750776.92,
+      "driftUsd": -28481385.96,
+      "flagged": true
+    },
+    {
+      "sector": "Agency",
+      "actualPct": 12.45,
+      "targetPct": 10.0,
+      "driftPp": 2.45,
+      "actualUsd": 67541572.42,
+      "targetUsd": 54250258.97,
+      "driftUsd": 13291313.45,
+      "flagged": false
+    }
+  ],
+  "durationDrift": [
+    {
+      "bucket": "0-3y",
+      "actualPct": 12.78,
+      "targetPct": 20.0,
+      "driftPp": -7.22,
+      "actualUsd": 69331830.97,
+      "targetUsd": 108500517.94,
+      "driftUsd": -39168686.97,
+      "flagged": true
+    },
+    {
+      "bucket": "3-7y",
+      "actualPct": 33.61,
+      "targetPct": 35.0,
+      "driftPp": -1.39,
+      "actualUsd": 182335120.4,
+      "targetUsd": 189875906.4,
+      "driftUsd": -7540786.0,
+      "flagged": false
+    },
+    {
+      "bucket": "7-15y",
+      "actualPct": 39.98,
+      "targetPct": 30.0,
+      "driftPp": 9.98,
+      "actualUsd": 216892535.37,
+      "targetUsd": 162750776.92,
+      "driftUsd": 54141758.45,
+      "flagged": true
+    },
+    {
+      "bucket": "15y+",
+      "actualPct": 13.63,
+      "targetPct": 15.0,
+      "driftPp": -1.37,
+      "actualUsd": 73943102.98,
+      "targetUsd": 81375388.46,
+      "driftUsd": -7432285.48,
+      "flagged": false
+    }
+  ],
+  "flaggedSectorCount": 4,
+  "flaggedDurationBucketCount": 2,
+  "recommendedTrades": {
+    "sells": [
+      {
+        "action": "SELL",
+        "position_id": "POS-0064",
+        "issuer": "Frontier Media",
+        "sector": "Corporate HY",
+        "positionMarketValue": 11184701.24,
+        "recommendedSellUsd": 11184701.24
+      },
+      {
+        "action": "SELL",
+        "position_id": "POS-0069",
+        "issuer": "Blackstone Drilling",
+        "sector": "Corporate HY",
+        "positionMarketValue": 10560859.66,
+        "recommendedSellUsd": 10560859.66
+      },
+      {
+        "action": "SELL",
+        "position_id": "POS-0073",
+        "issuer": "Ironclad Materials",
+        "sector": "Corporate HY",
+        "positionMarketValue": 10054234.36,
+        "recommendedSellUsd": 10054234.36
+      },
+      {
+        "action": "SELL",
+        "position_id": "POS-0061",
+        "issuer": "Ironclad Materials",
+        "sector": "Corporate HY",
+        "positionMarketValue": 9825569.5,
+        "recommendedSellUsd": 7802893.79
+      },
+      {
+        "action": "SELL",
+        "position_id": "POS-0052",
+        "issuer": "Harborview Energy",
+        "sector": "Corporate IG",
+        "positionMarketValue": 11897852.38,
+        "recommendedSellUsd": 11897852.38
+      },
+      {
+        "action": "SELL",
+        "position_id": "POS-0058",
+        "issuer": "Oakmont Consumer",
+        "sector": "Corporate IG",
+        "positionMarketValue": 11693027.14,
+        "recommendedSellUsd": 11693027.14
+      },
+      {
+        "action": "SELL",
+        "position_id": "POS-0050",
+        "issuer": "Oakmont Consumer",
+        "sector": "Corporate IG",
+        "positionMarketValue": 11510071.49,
+        "recommendedSellUsd": 7928520.94
+      }
+    ],
+    "buys": [
+      {
+        "action": "BUY",
+        "sector": "Municipal",
+        "recommendedAddUsd": 55986267.26,
+        "rationale": "Municipal is 10.32pp below its 15% target weight; add exposure via new purchases (no existing underweight-sector position is large enough to reallocate from within the current book)."
+      },
+      {
+        "action": "BUY",
+        "sector": "US Treasury",
+        "recommendedAddUsd": 28481385.96,
+        "rationale": "US Treasury is 5.25pp below its 30% target weight; add exposure via new purchases (no existing underweight-sector position is large enough to reallocate from within the current book)."
+      }
+    ],
+    "totalSellUsd": 71122089.51,
+    "totalBuyUsd": 84467653.22
+  }
+}

@@ -242,6 +242,7 @@ for i, row in book.iterrows():
 # booked yet (e.g. a corporate-action exchange processed by the custodian
 # before the firm's accounting system caught up).
 N_EXTRA = 2
+extra_position_ids = []
 for j in range(N_EXTRA):
     sector = "Corporate IG"
     years_remaining = float(rng.uniform(2, 8))
@@ -262,6 +263,7 @@ for j in range(N_EXTRA):
         "custodian_price": round(price, 4), "custodian_quantity": face_value,
         "custodian_market_value": round(face_value / 100 * price, 2), "custodian_accrued_interest": 0.0,
     })
+    extra_position_ids.append(extra_id)
     opened = ASOF_DATE - pd.Timedelta(days=int(rng.integers(1, 8)))
     break_log_rows.append({
         "break_id": f"BRK-{break_id:05d}", "position_id": extra_id,
@@ -414,12 +416,27 @@ for i in range(N_COLLATERAL):
 
 collateral = pd.DataFrame(collateral_rows)
 
+# ==============================================================================
+# Ground truth: which positions actually had a break injected at generation
+# time, and what type -- persisted so the reconciliation engine's detection
+# can be scored against a known answer key instead of just asserting it works.
+# Built purely from bookkeeping already captured above (the `assigned` array
+# and `extra_position_ids`); it does not consume any additional random draws,
+# so it does not change any other generated figure in this file.
+# ==============================================================================
+ground_truth = pd.concat([
+    pd.DataFrame({"position_id": book["position_id"].values, "injected_break_type": assigned}),
+    pd.DataFrame({"position_id": extra_position_ids, "injected_break_type": ["Extra at Custodian"] * N_EXTRA}),
+], ignore_index=True)
+ground_truth["is_injected_exception"] = ground_truth["injected_break_type"] != "Clean"
+
 # ---- Persist ------------------------------------------------------------------
 book.to_csv("data/book_of_record.csv", index=False)
 custodian.to_csv("data/custodian_statement.csv", index=False)
 break_log.to_csv("data/break_log.csv", index=False)
 income_events.to_csv("data/income_events.csv", index=False)
 collateral.to_csv("data/collateral_positions.csv", index=False)
+ground_truth.to_csv("data/injected_breaks_ground_truth.csv", index=False)
 
 print(f"Book of record: {len(book)} positions")
 print(f"Custodian statement: {len(custodian)} positions")

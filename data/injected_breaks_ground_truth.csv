@@ -1,0 +1,83 @@
+position_id,injected_break_type,is_injected_exception
+POS-0001,Quantity / Trade Timing,True
+POS-0002,Clean,False
+POS-0003,Price Difference,True
+POS-0004,Quantity / Trade Timing,True
+POS-0005,Accrued Interest Difference,True
+POS-0006,Price Difference,True
+POS-0007,Clean,False
+POS-0008,Clean,False
+POS-0009,Clean,False
+POS-0010,Clean,False
+POS-0011,Clean,False
+POS-0012,Clean,False
+POS-0013,Price Difference,True
+POS-0014,Clean,False
+POS-0015,Clean,False
+POS-0016,Clean,False
+POS-0017,Clean,False
+POS-0018,Clean,False
+POS-0019,Clean,False
+POS-0020,Clean,False
+POS-0021,Clean,False
+POS-0022,Clean,False
+POS-0023,Clean,False
+POS-0024,Clean,False
+POS-0025,Clean,False
+POS-0026,Clean,False
+POS-0027,Clean,False
+POS-0028,Accrued Interest Difference,True
+POS-0029,Quantity / Trade Timing,True
+POS-0030,Clean,False
+POS-0031,Clean,False
+POS-0032,Clean,False
+POS-0033,Price Difference,True
+POS-0034,Clean,False
+POS-0035,Price Difference,True
+POS-0036,Clean,False
+POS-0037,Clean,False
+POS-0038,Clean,False
+POS-0039,Clean,False
+POS-0040,Clean,False
+POS-0041,Clean,False
+POS-0042,Price Difference,True
+POS-0043,Clean,False
+POS-0044,Clean,False
+POS-0045,Clean,False
+POS-0046,Clean,False
+POS-0047,Clean,False
+POS-0048,Accrued Interest Difference,True
+POS-0049,Clean,False
+POS-0050,Accrued Interest Difference,True
+POS-0051,Price Difference,True
+POS-0052,Clean,False
+POS-0053,Clean,False
+POS-0054,Clean,False
+POS-0055,Accrued Interest Difference,True
+POS-0056,Clean,False
+POS-0057,Clean,False
+POS-0058,Clean,False
+POS-0059,Clean,False
+POS-0060,Clean,False
+POS-0061,Clean,False
+POS-0062,Clean,False
+POS-0063,Clean,False
+POS-0064,Clean,False
+POS-0065,Clean,False
+POS-0066,Clean,False
+POS-0067,Clean,False
+POS-0068,Clean,False
+POS-0069,Accrued Interest Difference,True
+POS-0070,Clean,False
+POS-0071,Clean,False
+POS-0072,Clean,False
+POS-0073,Clean,False
+POS-0074,Clean,False
+POS-0075,Clean,False
+POS-0076,Clean,False
+POS-0077,Clean,False
+POS-0078,Quantity / Trade Timing,True
+POS-0079,Clean,False
+POS-0080,Clean,False
+POS-0081,Extra at Custodian,True
+POS-0082,Extra at Custodian,True

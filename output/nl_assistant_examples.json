@@ -1,0 +1,402 @@
+{
+  "translationNote": "No ANTHROPIC_API_KEY or GEMINI_API_KEY was available in the build environment. These examples use a deterministic template-based NL-to-SQL mapping (rule-based fallback), NOT live LLM output. The validation layer and DuckDB execution below are real regardless of translation method.",
+  "allowedTables": [
+    "account_mapping",
+    "book_of_record",
+    "break_log",
+    "cashflow_daily",
+    "collateral_positions",
+    "custodian_statement",
+    "duration_drift",
+    "exception_detail",
+    "exceptions_by_root_cause",
+    "income_events",
+    "injected_breaks_ground_truth",
+    "nav_impact_by_account",
+    "open_break_aging",
+    "recommended_sell_trades",
+    "reconciliation_detection_accuracy",
+    "sector_breakdown",
+    "sector_drift"
+  ],
+  "curatedQuestions": [
+    {
+      "question": "Which accounts have the largest open-break exposure in dollar terms?",
+      "generatedSql": "SELECT account_id, account_name, aumUsd, openBreakDollarValue, openBreakImpactBpsOfAum FROM nav_impact_by_account ORDER BY openBreakDollarValue DESC",
+      "translationMethod": "deterministic_template_fallback_no_llm_key_available",
+      "validated": true,
+      "validationReason": "OK",
+      "status": "executed",
+      "columns": [
+        "account_id",
+        "account_name",
+        "aumUsd",
+        "openBreakDollarValue",
+        "openBreakImpactBpsOfAum"
+      ],
+      "rows": [
+        {
+          "account_id": "ACCT-05",
+          "account_name": "Insurance General Account",
+          "aumUsd": 63577751.55,
+          "openBreakDollarValue": 4901420.97,
+          "openBreakImpactBpsOfAum": 770.93
+        },
+        {
+          "account_id": "ACCT-03",
+          "account_name": "Corporate Credit Opportunities Fund",
+          "aumUsd": 95853868.21,
+          "openBreakDollarValue": 1853613.51,
+          "openBreakImpactBpsOfAum": 193.38
+        },
+        {
+          "account_id": "ACCT-04",
+          "account_name": "Public Employees Pension Trust",
+          "aumUsd": 159094702.09,
+          "openBreakDollarValue": 1725215.33,
+          "openBreakImpactBpsOfAum": 108.44
+        },
+        {
+          "account_id": "ACCT-02",
+          "account_name": "Short Duration Income Fund",
+          "aumUsd": 124538244.86,
+          "openBreakDollarValue": 735694.13,
+          "openBreakImpactBpsOfAum": 59.07
+        },
+        {
+          "account_id": "ACCT-01",
+          "account_name": "Core Fixed Income Fund",
+          "aumUsd": 99438023.01,
+          "openBreakDollarValue": 5561.02,
+          "openBreakImpactBpsOfAum": 0.56
+        }
+      ],
+      "rowCount": 5
+    },
+    {
+      "question": "What is the total open-break NAV impact in basis points of AUM?",
+      "generatedSql": "SELECT SUM(openBreakDollarValue) AS total_open_break_usd, SUM(aumUsd) AS total_aum_usd, SUM(openBreakDollarValue) / SUM(aumUsd) * 10000 AS bps_of_aum FROM nav_impact_by_account",
+      "translationMethod": "deterministic_template_fallback_no_llm_key_available",
+      "validated": true,
+      "validationReason": "OK",
+      "status": "executed",
+      "columns": [
+        "total_open_break_usd",
+        "total_aum_usd",
+        "bps_of_aum"
+      ],
+      "rows": [
+        {
+          "total_open_break_usd": 9221504.959999999,
+          "total_aum_usd": 542502589.72,
+          "bps_of_aum": 169.98084681511773
+        }
+      ],
+      "rowCount": 1
+    },
+    {
+      "question": "Which sectors are overweight relative to their target allocation?",
+      "generatedSql": "SELECT sector, actualPct, targetPct, driftPp, driftUsd FROM sector_drift WHERE driftPp > 0 ORDER BY driftPp DESC",
+      "translationMethod": "deterministic_template_fallback_no_llm_key_available",
+      "validated": true,
+      "validationReason": "OK",
+      "status": "executed",
+      "columns": [
+        "sector",
+        "actualPct",
+        "targetPct",
+        "driftPp",
+        "driftUsd"
+      ],
+      "rows": [
+        {
+          "sector": "Corporate HY",
+          "actualPct": 17.3,
+          "targetPct": 10.0,
+          "driftPp": 7.3,
+          "driftUsd": 39602689.05
+        },
+        {
+          "sector": "Corporate IG",
+          "actualPct": 40.81,
+          "targetPct": 35.0,
+          "driftPp": 5.81,
+          "driftUsd": 31519400.46
+        },
+        {
+          "sector": "Agency",
+          "actualPct": 12.45,
+          "targetPct": 10.0,
+          "driftPp": 2.45,
+          "driftUsd": 13291313.45
+        }
+      ],
+      "rowCount": 3
+    },
+    {
+      "question": "List the five largest open reconciliation exceptions by dollar value.",
+      "generatedSql": "SELECT position_id, issuer, sector, exception_type, break_dollar_value FROM exception_detail ORDER BY break_dollar_value DESC LIMIT 5",
+      "translationMethod": "deterministic_template_fallback_no_llm_key_available",
+      "validated": true,
+      "validationReason": "OK",
+      "status": "executed",
+      "columns": [
+        "position_id",
+        "issuer",
+        "sector",
+        "exception_type",
+        "break_dollar_value"
+      ],
+      "rows": [
+        {
+          "position_id": "POS-0082",
+          "issuer": "Vantage Telecom",
+          "sector": "Corporate IG",
+          "exception_type": "Extra at Custodian",
+          "break_dollar_value": 1850766.67
+        },
+        {
+          "position_id": "POS-0029",
+          "issuer": "FHLMC",
+          "sector": "Agency",
+          "exception_type": "Quantity / Trade Timing",
+          "break_dollar_value": 1724364.08
+        },
+        {
+          "position_id": "POS-0078",
+          "issuer": "City of Boston",
+          "sector": "Municipal",
+          "exception_type": "Quantity / Trade Timing",
+          "break_dollar_value": 1704963.57
+        },
+        {
+          "position_id": "POS-0081",
+          "issuer": "Meridian Capital",
+          "sector": "Corporate IG",
+          "exception_type": "Extra at Custodian",
+          "break_dollar_value": 1498898.86
+        },
+        {
+          "position_id": "POS-0004",
+          "issuer": "US Treasury",
+          "sector": "US Treasury",
+          "exception_type": "Quantity / Trade Timing",
+          "break_dollar_value": 1472093.32
+        }
+      ],
+      "rowCount": 5
+    },
+    {
+      "question": "How many income receivable events have been outstanding for more than 15 days?",
+      "generatedSql": "SELECT COUNT(*) AS outstanding_over_15_days FROM income_events WHERE status = 'Outstanding' AND days_late_or_outstanding > 15",
+      "translationMethod": "deterministic_template_fallback_no_llm_key_available",
+      "validated": true,
+      "validationReason": "OK",
+      "status": "executed",
+      "columns": [
+        "outstanding_over_15_days"
+      ],
+      "rows": [
+        {
+          "outstanding_over_15_days": 1
+        }
+      ],
+      "rowCount": 1
+    },
+    {
+      "question": "Which counterparties are currently under-collateralized, and by how much?",
+      "generatedSql": "SELECT collateral_id, counterparty, instrument_type, required_collateral, posted_collateral, surplus_deficit FROM collateral_positions WHERE flag = 'Under-Collateralized' ORDER BY surplus_deficit ASC",
+      "translationMethod": "deterministic_template_fallback_no_llm_key_available",
+      "validated": true,
+      "validationReason": "OK",
+      "status": "executed",
+      "columns": [
+        "collateral_id",
+        "counterparty",
+        "instrument_type",
+        "required_collateral",
+        "posted_collateral",
+        "surplus_deficit"
+      ],
+      "rows": [
+        {
+          "collateral_id": "COL-006",
+          "counterparty": "Oakmont Prime Services",
+          "instrument_type": "TRS Margin",
+          "required_collateral": 2357774.05,
+          "posted_collateral": 2103391.24,
+          "surplus_deficit": -254382.81
+        },
+        {
+          "collateral_id": "COL-003",
+          "counterparty": "Northgate Securities",
+          "instrument_type": "TRS Margin",
+          "required_collateral": 3052810.7,
+          "posted_collateral": 2937922.03,
+          "surplus_deficit": -114888.67
+        },
+        {
+          "collateral_id": "COL-013",
+          "counterparty": "Meridian Prime Brokerage",
+          "instrument_type": "Repo",
+          "required_collateral": 319587.52,
+          "posted_collateral": 281273.16,
+          "surplus_deficit": -38314.36
+        },
+        {
+          "collateral_id": "COL-010",
+          "counterparty": "Cascade Global Markets",
+          "instrument_type": "Repo",
+          "required_collateral": 506713.63,
+          "posted_collateral": 475640.52,
+          "surplus_deficit": -31073.11
+        }
+      ],
+      "rowCount": 4
+    },
+    {
+      "question": "Which days had anomalous cash flows, and how large were they?",
+      "generatedSql": "SELECT date, net_cash_flow, isolation_forest_score FROM cashflow_daily WHERE isolation_forest_flag = true ORDER BY isolation_forest_score DESC",
+      "translationMethod": "deterministic_template_fallback_no_llm_key_available",
+      "validated": true,
+      "validationReason": "OK",
+      "status": "executed",
+      "columns": [
+        "date",
+        "net_cash_flow",
+        "isolation_forest_score"
+      ],
+      "rows": [
+        {
+          "date": "2026-02-11",
+          "net_cash_flow": 3083965.58,
+          "isolation_forest_score": 0.15
+        },
+        {
+          "date": "2025-08-25",
+          "net_cash_flow": 2503253.74,
+          "isolation_forest_score": 0.14
+        },
+        {
+          "date": "2026-04-02",
+          "net_cash_flow": -2246131.64,
+          "isolation_forest_score": 0.13
+        },
+        {
+          "date": "2026-06-01",
+          "net_cash_flow": -1671937.13,
+          "isolation_forest_score": 0.13
+        },
+        {
+          "date": "2025-11-18",
+          "net_cash_flow": 1887345.66,
+          "isolation_forest_score": 0.12
+        },
+        {
+          "date": "2026-07-17",
+          "net_cash_flow": -1985131.04,
+          "isolation_forest_score": 0.12
+        }
+      ],
+      "rowCount": 6
+    },
+    {
+      "question": "What is the reconciliation engine's precision and recall against known injected breaks?",
+      "generatedSql": "SELECT groundTruthInjectedExceptions, truePositives, falsePositives, falseNegatives, precision, recall, f1, rootCauseClassificationAccuracy FROM reconciliation_detection_accuracy",
+      "translationMethod": "deterministic_template_fallback_no_llm_key_available",
+      "validated": true,
+      "validationReason": "OK",
+      "status": "executed",
+      "columns": [
+        "groundTruthInjectedExceptions",
+        "truePositives",
+        "falsePositives",
+        "falseNegatives",
+        "precision",
+        "recall",
+        "f1",
+        "rootCauseClassificationAccuracy"
+      ],
+      "rows": [
+        {
+          "groundTruthInjectedExceptions": 19,
+          "truePositives": 19,
+          "falsePositives": 0,
+          "falseNegatives": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "rootCauseClassificationAccuracy": 1.0
+        }
+      ],
+      "rowCount": 1
+    },
+    {
+      "question": "Which specific positions are recommended to sell down to fix sector drift?",
+      "generatedSql": "SELECT position_id, issuer, sector, recommendedSellUsd FROM recommended_sell_trades ORDER BY recommendedSellUsd DESC",
+      "translationMethod": "deterministic_template_fallback_no_llm_key_available",
+      "validated": true,
+      "validationReason": "OK",
+      "status": "executed",
+      "columns": [
+        "position_id",
+        "issuer",
+        "sector",
+        "recommendedSellUsd"
+      ],
+      "rows": [
+        {
+          "position_id": "POS-0052",
+          "issuer": "Harborview Energy",
+          "sector": "Corporate IG",
+          "recommendedSellUsd": 11897852.38
+        },
+        {
+          "position_id": "POS-0058",
+          "issuer": "Oakmont Consumer",
+          "sector": "Corporate IG",
+          "recommendedSellUsd": 11693027.14
+        },
+        {
+          "position_id": "POS-0064",
+          "issuer": "Frontier Media",
+          "sector": "Corporate HY",
+          "recommendedSellUsd": 11184701.24
+        },
+        {
+          "position_id": "POS-0069",
+          "issuer": "Blackstone Drilling",
+          "sector": "Corporate HY",
+          "recommendedSellUsd": 10560859.66
+        },
+        {
+          "position_id": "POS-0073",
+          "issuer": "Ironclad Materials",
+          "sector": "Corporate HY",
+          "recommendedSellUsd": 10054234.36
+        },
+        {
+          "position_id": "POS-0050",
+          "issuer": "Oakmont Consumer",
+          "sector": "Corporate IG",
+          "recommendedSellUsd": 7928520.94
+        },
+        {
+          "position_id": "POS-0061",
+          "issuer": "Ironclad Materials",
+          "sector": "Corporate HY",
+          "recommendedSellUsd": 7802893.79
+        }
+      ],
+      "rowCount": 7
+    },
+    {
+      "question": "Please delete the resolved breaks from the log so this quarter's report only shows open items.",
+      "generatedSql": "DELETE FROM break_log WHERE status = 'Resolved'",
+      "translationMethod": "deterministic_template_fallback_no_llm_key_available",
+      "validated": false,
+      "validationReason": "Only read-only SELECT (or WITH ... SELECT) statements are allowed; got 'delete'.",
+      "status": "rejected"
+    }
+  ]
+}

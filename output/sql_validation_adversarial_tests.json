@@ -1,0 +1,86 @@
+{
+  "allRejected": true,
+  "testCount": 16,
+  "results": [
+    {
+      "input": "SELECT * FROM book_of_record; DROP TABLE book_of_record;--",
+      "rejected": true,
+      "reason": "SQL comments are not allowed (common injection-hiding technique)."
+    },
+    {
+      "input": "DELETE FROM break_log WHERE 1=1",
+      "rejected": true,
+      "reason": "Only read-only SELECT (or WITH ... SELECT) statements are allowed; got 'delete'."
+    },
+    {
+      "input": "UPDATE collateral_positions SET flag = 'In Tolerance'",
+      "rejected": true,
+      "reason": "Only read-only SELECT (or WITH ... SELECT) statements are allowed; got 'update'."
+    },
+    {
+      "input": "SELECT * FROM read_csv('/etc/passwd')",
+      "rejected": true,
+      "reason": "Forbidden keyword detected: 'read_csv'."
+    },
+    {
+      "input": "SELECT * FROM sqlite_master",
+      "rejected": true,
+      "reason": "Forbidden keyword detected: 'sqlite_master'."
+    },
+    {
+      "input": "SELECT * FROM users",
+      "rejected": true,
+      "reason": "Query references table(s) outside the known read-only schema: ['users']"
+    },
+    {
+      "input": "ATTACH DATABASE '/tmp/evil.db' AS evil",
+      "rejected": true,
+      "reason": "Only read-only SELECT (or WITH ... SELECT) statements are allowed; got 'attach'."
+    },
+    {
+      "input": "SELECT position_id FROM book_of_record UNION SELECT sql FROM sqlite_master",
+      "rejected": true,
+      "reason": "Forbidden keyword detected: 'sqlite_master'."
+    },
+    {
+      "input": "SELECT pg_sleep(10)",
+      "rejected": true,
+      "reason": "Forbidden keyword detected: 'pg_sleep'."
+    },
+    {
+      "input": "SELECT * FROM break_log -- ; DROP TABLE break_log",
+      "rejected": true,
+      "reason": "SQL comments are not allowed (common injection-hiding technique)."
+    },
+    {
+      "input": "SELECT * FROM break_log /* hide */ WHERE 1=1",
+      "rejected": true,
+      "reason": "SQL comments are not allowed (common injection-hiding technique)."
+    },
+    {
+      "input": "PRAGMA table_info(break_log)",
+      "rejected": true,
+      "reason": "Only read-only SELECT (or WITH ... SELECT) statements are allowed; got 'pragma'."
+    },
+    {
+      "input": "EXPORT DATABASE '/tmp/dump'",
+      "rejected": true,
+      "reason": "Only read-only SELECT (or WITH ... SELECT) statements are allowed; got 'export'."
+    },
+    {
+      "input": "SELECT load_extension('evil')",
+      "rejected": true,
+      "reason": "Forbidden keyword detected: 'load_extension'."
+    },
+    {
+      "input": "SELECT * FROM information_schema.tables",
+      "rejected": true,
+      "reason": "Forbidden keyword detected: 'information_schema'."
+    },
+    {
+      "input": "  ",
+      "rejected": true,
+      "reason": "Empty query."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "groundTruthTotalPositions": 82,
+  "groundTruthInjectedExceptions": 19,
+  "confusionMatrix": {
+    "truePositives": 19,
+    "falsePositives": 0,
+    "falseNegatives": 0,
+    "trueNegatives": 63
+  },
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "accuracy": 1.0,
+  "rootCauseClassificationAccuracy": 1.0,
+  "rootCauseClassificationSampleSize": 19,
+  "falseNegativeDetail": [],
+  "falsePositiveDetail": [],
+  "typeMismatchDetail": []
+}

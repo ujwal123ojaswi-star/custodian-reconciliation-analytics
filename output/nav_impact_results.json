@@ -1,0 +1,54 @@
+{
+  "headline": {
+    "openBreakDollarValue": 9221504.96,
+    "totalPortfolioMarketValue": 542502589.72,
+    "openBreakImpactBpsOfAum": 169.98
+  },
+  "byAccount": [
+    {
+      "account_id": "ACCT-05",
+      "account_name": "Insurance General Account",
+      "aumUsd": 63577751.55,
+      "openBreakCount": 3,
+      "openBreakDollarValue": 4901420.97,
+      "openBreakImpactBpsOfAum": 770.93
+    },
+    {
+      "account_id": "ACCT-03",
+      "account_name": "Corporate Credit Opportunities Fund",
+      "aumUsd": 95853868.21,
+      "openBreakCount": 3,
+      "openBreakDollarValue": 1853613.51,
+      "openBreakImpactBpsOfAum": 193.38
+    },
+    {
+      "account_id": "ACCT-04",
+      "account_name": "Public Employees Pension Trust",
+      "aumUsd": 159094702.09,
+      "openBreakCount": 8,
+      "openBreakDollarValue": 1725215.33,
+      "openBreakImpactBpsOfAum": 108.44
+    },
+    {
+      "account_id": "ACCT-02",
+      "account_name": "Short Duration Income Fund",
+      "aumUsd": 124538244.86,
+      "openBreakCount": 4,
+      "openBreakDollarValue": 735694.13,
+      "openBreakImpactBpsOfAum": 59.07
+    },
+    {
+      "account_id": "ACCT-01",
+      "account_name": "Core Fixed Income Fund",
+      "aumUsd": 99438023.01,
+      "openBreakCount": 5,
+      "openBreakDollarValue": 5561.02,
+      "openBreakImpactBpsOfAum": 0.56
+    }
+  ],
+  "validation": {
+    "headlineOpenBreakDollarValue": 9221504.96,
+    "sumOfPerAccountOpenBreakDollarValue": 9221504.96,
+    "matches": true
+  }
+}
